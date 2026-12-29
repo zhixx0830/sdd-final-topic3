@@ -32,6 +32,7 @@ def build_demo(ask_fn=None):
 
     with gr.Blocks(title=APP_TITLE) as demo:
         gr.Markdown(f"# {APP_TITLE}")
+        gr.Markdown("請貼上 50–800 字的自傳或申請動機，選擇語氣後點擊「開始修飾」，即可獲得改寫結果與最多 3 條修改建議。")
         bio_input = gr.Textbox(
             label=f"自傳或申請動機原文（{MIN_CHARS}–{MAX_CHARS} 字）",
             placeholder="請貼上自傳或申請動機……",
