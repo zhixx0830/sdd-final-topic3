@@ -98,6 +98,7 @@ def rewrite_bio(text, tone, ask_fn):
         message = f"改寫完成，共 {new_len} 字。改寫後比原文長很多，請確認內容。"
     else:
         message = f"改寫完成，共 {new_len} 字。"
+    message += "送出前請再自己讀一遍。"
 
     return _result(
         True,
