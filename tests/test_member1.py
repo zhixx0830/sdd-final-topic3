@@ -17,7 +17,7 @@ def test_rewrite_bio_success():
     assert res["message"] == "改寫完成，共 60 字。送出前請再自己讀一遍。"
     assert res["original_length"] == 60
     # 故意寫錯：實際為 60，先寫 999 讓 CI 亮紅燈
-    assert res["rewritten_length"] == 999
+    assert res["rewritten_length"] == 60
     assert len(res["suggestions"]) == 3
 
 
