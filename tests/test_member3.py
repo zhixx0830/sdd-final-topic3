@@ -27,7 +27,7 @@ def test_rewrite_bio_caps_suggestions_at_three():
     res = service.rewrite_bio("我" * 60, "簡潔", make_fake_ask(FOUR_SUGGESTIONS_REPLY))
     assert res["ok"] is True
     # 故意寫錯：實際最多只取前 3 條，先寫 4 讓 CI 亮紅燈
-    assert len(res["suggestions"]) == 4
+    assert len(res["suggestions"]) == 3
 
 
 def test_build_prompt_contains_constraints():
