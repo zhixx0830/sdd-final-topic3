@@ -17,7 +17,7 @@ def test_rewrite_bio_too_short():
     res = service.rewrite_bio("字" * 49, "正式", make_fake_ask(VALID_REPLY))
     assert res["ok"] is False
     # 故意寫錯：實際為「內容太短，請至少寫 50 字。」
-    assert res["message"] == "太短了"
+    assert res["message"] == "內容太短，請至少寫 50 字。"
 
 
 def test_rewrite_bio_too_long():
